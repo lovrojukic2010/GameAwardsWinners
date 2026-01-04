@@ -1,0 +1,42 @@
+.redirect-main {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.redirect-main::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: url("../images/tga_key_art_side.avif");
+  background-repeat: no-repeat;
+  background-position: center top;
+  background-size: cover;
+  opacity: 0.65;
+  z-index: -1;
+}
+
+.redirect-overlay-box {
+  position: absolute;
+  top: 35%;
+  left: 0;
+  transform: none;
+  width: 100%;
+  padding: 2rem;
+  color: white;
+}
+
+.redirect-overlay-box h2 {
+  font-size: 8.4375rem;
+  color: white;
+  font-weight: bold;
+  text-align: center;
+}
+.redirect-overlay-box h3 {
+  font-size: 2.4375rem;
+  color: white;
+  font-weight: bold;
+  text-align: center;
+}

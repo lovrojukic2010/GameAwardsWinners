@@ -1,0 +1,96 @@
+.first-main {
+  position: relative;
+  min-height: 90vh;
+}
+
+.first-main::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: url("../images/tga_key_art_side.avif");
+  background-repeat: no-repeat;
+  background-position: center top;
+  background-size: cover;
+  opacity: 0.65;
+}
+
+.overlay-box {
+  position: absolute;
+  top: 10%;
+  left: 0;
+  transform: none;
+  width: 100%;
+  padding: 2rem;
+  color: white;
+}
+
+.overlay-box h2 {
+  font-size: 8.4375rem;
+  color: white;
+  font-weight: bold;
+  text-align: center;
+}
+
+.btn-row {
+  position: absolute;
+  top: 70%;
+  left: 52%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 2.5rem;
+}
+
+.main-btn {
+  font-weight: bold;
+  border-radius: 3%;
+  text-decoration: none;
+  padding: 2.1875rem 7.1875rem;
+  font-size: 2.1875rem;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #198dbb;
+  color: white;
+  transition: transform 0.2s ease-in-out;
+}
+
+a.main-btn:hover {
+  text-decoration: none;
+  background-color: #ba8843;
+  color: #ffffff;
+  border-color: #ba8843;
+  transform: scale(1.1);
+}
+
+.details-section {
+  max-width: 125rem;
+  margin: 0 auto;
+}
+
+.details-text {
+  margin-bottom: 1.5rem;
+  font-size: 2.5rem;
+  color: white;
+  text-align: justify;
+}
+
+.details-image {
+  text-align: center;
+  margin: 1.5rem 0;
+}
+
+.details-image img {
+  width: 80%;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+  border: 7px solid #ba8843;
+  border-radius: 0.5rem;
+}
+
+.info-text {
+  color: white;
+  font-style: italic;
+  font-size: 2.1875rem;
+  text-align: center;
+}

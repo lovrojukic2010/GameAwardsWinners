@@ -1,0 +1,120 @@
+.vote-main {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.vote-main::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: url("../images/tga_key_art_side.avif");
+  background-repeat: no-repeat;
+  background-position: center top;
+  background-size: cover;
+  opacity: 0.65;
+  z-index: -1;
+}
+
+.vote-overlay-box {
+  position: absolute;
+  top: 1%;
+  left: 0;
+  transform: none;
+  width: 100%;
+  padding: 2rem;
+  color: white;
+}
+
+.vote-overlay-box h2 {
+  font-size: 8.4375rem;
+  color: white;
+  font-weight: bold;
+  text-align: center;
+}
+
+.vote-game {  
+  display: grid;
+  grid-template-columns: repeat(6, 25rem); 
+  gap: 1.2rem;
+  padding-top: 10%;
+  align-items: stretch; 
+}
+
+.vote-card {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 2 / 3;    
+  overflow: hidden;
+  cursor: pointer;
+  box-sizing: border-box;
+}
+
+.vote-game img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.vote-overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  padding-bottom: 1.5rem;
+  background: rgba(0, 0, 0, 0.55);
+  color: #fff;
+  font-weight: bold;
+  font-size: 2rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  opacity: 0;
+  transition: opacity 0.2s ease-in-out;
+}
+
+.vote-card:hover .vote-overlay {
+  opacity: 1;
+}
+
+.vote-card.selected {
+  border: 9px solid #ba8843;
+  box-sizing: border-box;
+  opacity: 1;
+
+}
+.vote-card:not(.selected):hover .vote-overlay {
+  opacity: 1;
+}
+
+.vote-card.selected .vote-overlay {
+  opacity: 0;
+}
+
+.vote-btn {
+  font-weight: bold;
+  margin-top: 3%;
+  margin-bottom: 3%;
+  border-radius: 3%;
+  text-decoration: none;
+  padding: 2.625rem 15.625rem;
+  font-size: 3.125rem;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #198dbb;
+  color: white;
+  display: none;
+  transition: transform 0.2s ease-in-out;
+  box-sizing: border-box;
+}
+
+a.vote-btn:hover {
+  text-decoration: none;
+  background-color: #ba8843;
+  color: #ffffff;
+  border-color: #ba8843;
+  transform: scale(1.1);
+}
