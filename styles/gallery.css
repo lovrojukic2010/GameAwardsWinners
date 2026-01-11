@@ -76,15 +76,15 @@ a.gallery-btn:hover {
   transition: filter 0.2s ease;
 }
 
-.game-gallery > div:hover img {
+.game-gallery>div:hover img {
   filter: blur(0.625rem) grayscale(60%);
 }
 
-.game-gallery > div {
+.game-gallery>div {
   position: relative;
 }
 
-.game-gallery > div::after {
+.game-gallery>div::after {
   content: "";
   white-space: pre-wrap;
   position: absolute;
@@ -104,67 +104,67 @@ a.gallery-btn:hover {
   transition: opacity 0.2s ease;
 }
 
-.game-gallery > div:hover::after {
+.game-gallery>div:hover::after {
   opacity: 1;
   border-radius: 0.5rem;
 }
 
-.game-gallery > div:nth-child(1)::after {
+.game-gallery>div:nth-child(1)::after {
   content: "2014\A\A\A\A Dragon Age: Inquisition\A\A\A\A Learn more";
   font-weight: bold;
 }
 
-.game-gallery > div:nth-child(2)::after {
+.game-gallery>div:nth-child(2)::after {
   content: "2015\A\A\A\A The Witcher 3\A\A\A\A Learn more";
   font-weight: bold;
 }
 
-.game-gallery > div:nth-child(3)::after {
+.game-gallery>div:nth-child(3)::after {
   content: "2016\A\A\A\A Overwatch\A\A\A\A Learn more";
   font-weight: bold;
 }
 
-.game-gallery > div:nth-child(4)::after {
+.game-gallery>div:nth-child(4)::after {
   content: "2017\A\A\A The Legend of Zelda: Breath of the Wild\A\A\A Learn more";
   font-weight: bold;
 }
 
-.game-gallery > div:nth-child(5)::after {
+.game-gallery>div:nth-child(5)::after {
   content: "2018\A\A\A\A God of War\A\A\A\A Learn more";
   font-weight: bold;
 }
 
-.game-gallery > div:nth-child(6)::after {
+.game-gallery>div:nth-child(6)::after {
   content: "2019\A\A\A Sekiro: Shadows Die Twice\A\A\A Learn more";
   font-weight: bold;
 }
 
-.game-gallery > div:nth-child(7)::after {
+.game-gallery>div:nth-child(7)::after {
   content: "2020\A\A\A\A The Last of Us Part II\A\A\A\A Learn more";
   font-weight: bold;
 }
 
-.game-gallery > div:nth-child(8)::after {
+.game-gallery>div:nth-child(8)::after {
   content: "2021\A\A\A\A It Takes Two\A\A\A\A Learn more";
   font-weight: bold;
 }
 
-.game-gallery > div:nth-child(9)::after {
+.game-gallery>div:nth-child(9)::after {
   content: "2022\A\A\A\A Elden Ring\A\A\A\A Learn more";
   font-weight: bold;
 }
 
-.game-gallery > div:nth-child(10)::after {
+.game-gallery>div:nth-child(10)::after {
   content: "2023\A\A\A\A Baldur's Gate 3\A\A\A\A Learn more";
   font-weight: bold;
 }
 
-.game-gallery > div:nth-child(11)::after {
+.game-gallery>div:nth-child(11)::after {
   content: "2024\A\A\A\A Astro Bot\A\A\A\A Learn more";
   font-weight: bold;
 }
 
-.game-gallery > div:nth-child(12)::after {
+.game-gallery>div:nth-child(12)::after {
   content: "2025\A\A\A Clair Obscur: Expedition 33\A\A\A Learn more";
   font-weight: bold;
 }

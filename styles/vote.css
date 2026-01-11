@@ -35,18 +35,18 @@
   text-align: center;
 }
 
-.vote-game {  
+.vote-game {
   display: grid;
-  grid-template-columns: repeat(6, 25rem); 
+  grid-template-columns: repeat(6, 25rem);
   gap: 1.2rem;
   padding-top: 10%;
-  align-items: stretch; 
+  align-items: stretch;
 }
 
 .vote-card {
   position: relative;
   width: 100%;
-  aspect-ratio: 2 / 3;    
+  aspect-ratio: 2 / 3;
   overflow: hidden;
   cursor: pointer;
   box-sizing: border-box;
@@ -85,6 +85,7 @@
   opacity: 1;
 
 }
+
 .vote-card:not(.selected):hover .vote-overlay {
   opacity: 1;
 }

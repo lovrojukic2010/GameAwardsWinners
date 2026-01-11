@@ -12,6 +12,7 @@
   background-position: center top;
   background-size: cover;
   opacity: 0.65;
+  z-index: -1;
 }
 
 .overlay-box {
