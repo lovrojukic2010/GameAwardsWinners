@@ -78,6 +78,11 @@ hr {
   border-color: #ba8843;
 }
 
+#current-site {
+  background: #ba8843;
+  color: #ffffff;
+}
+
 .awards-link {
   color: white;
   font-weight: bold;
