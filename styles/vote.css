@@ -37,7 +37,7 @@
 
 .vote-game {
   display: grid;
-  grid-template-columns: repeat(6, 25rem);
+  grid-template-columns: repeat(6, minmax(160px, 1fr));
   gap: 1.2rem;
   padding-top: 10%;
   align-items: stretch;
@@ -83,7 +83,6 @@
   border: 9px solid #ba8843;
   box-sizing: border-box;
   opacity: 1;
-
 }
 
 .vote-card:not(.selected):hover .vote-overlay {
@@ -118,4 +117,66 @@ a.vote-btn:hover {
   color: #ffffff;
   border-color: #ba8843;
   transform: scale(1.1);
+}
+
+/* Phone */
+@media (max-width: 600px) {
+  .vote-overlay-box{
+    padding: 3rem 1rem; 
+    padding-top: 4rem;
+  }
+  .vote-overlay-box h2{
+    font-size: 6rem; 
+  }
+
+  .vote-game{
+    grid-template-columns: repeat(3, minmax(140px, 1fr));
+    gap: 0.75rem;
+    padding-top: 35%;
+  }
+
+  .vote-overlay{
+    font-size: 1.1rem;
+    padding-bottom: 0.75rem;
+  }
+
+  .vote-btn{
+    font-size: 1.5rem;
+    padding: 3rem 10rem;
+    font-size: 3rem;
+  }
+
+  .vote-card.selected {
+    border: 4px solid #ba8843;
+}
+}
+
+/* Tablet */
+@media (min-width: 601px) and (max-width: 1024px) {
+  .vote-overlay-box{
+    padding: 3.5rem 2rem;
+    padding-top: 2.5rem;
+  }
+  .vote-overlay-box h2{
+    font-size: 10rem;
+  }
+
+  .vote-game{
+    grid-template-columns: repeat(3, minmax(200px, 1fr));
+    gap: 1rem;
+    padding-top: 18%;
+  }
+
+  .vote-overlay{
+    font-size: 1.4rem;
+  }
+
+  .vote-btn{
+    font-size: 2rem;
+    padding: 5rem 18rem;
+    font-size: 5rem;
+  }
+  .vote-card.selected {
+    border: 5px solid #ba8843;
+}
 }

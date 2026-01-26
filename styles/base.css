@@ -169,3 +169,73 @@ footer {
   padding-bottom: 0;
   margin-bottom: 0;
 }
+
+/* Phone */
+@media (max-width: 600px){
+
+  html{ font-size: 2vw; }
+
+  .logo-header{ 
+    width: 10rem; 
+    padding-top: 0.75rem;
+  }
+
+  .main-nav{
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .main-nav a{
+    font-size: 2.4rem;
+    padding: 1.4rem 2rem;
+  }
+
+  .footer-content{
+    padding-left: 1.2rem;
+    padding-right: 1.2rem;
+    height: auto;
+    gap: 1.5rem;
+  }
+
+  .site-logo{ gap: 2rem; }
+  .site-logo img{ width: 4.2rem; }
+
+  .footer-left-text,
+  .footer-right-text{
+    font-size: 2.4rem;
+  }
+
+  .help-link-text{ font-size: 2.2rem; }
+  .copyright{ font-size: 1.8rem; }
+}
+
+/* Tablet */
+@media (min-width: 601px) and (max-width: 1024px){
+
+  html{ font-size: 1vw; } 
+
+  .logo-header{ 
+    width: 10rem;
+    padding-top: 1rem; 
+  }
+
+  .main-nav a{
+    font-size: 3.5rem;
+    padding: 1.2rem 2.2rem; 
+  }
+
+  .footer-content{
+    padding-left: 3rem;    
+    padding-right: 3rem;
+    height: 18rem;
+  }
+
+  .footer-left-text,
+  .footer-right-text{
+    font-size: 2.6rem;
+  }
+
+  .site-logo img{ width: 4rem; }
+  .help-link-text{ font-size: 2.2rem; }
+  .copyright{ font-size: 1.9rem; }
+}

@@ -95,3 +95,84 @@ a.main-btn:hover {
   font-size: 2.1875rem;
   text-align: center;
 }
+
+/* Phone */
+@media (max-width: 600px){
+
+  .overlay-box{
+    top: 5%;
+    padding: 3.5rem 1rem;
+  }
+  .overlay-box h2{
+    font-size: 12rem;
+  }
+
+  .btn-row{
+    top: 60%;
+    left: 50%;
+    width: 90%;
+    transform: translateX(-50%);
+    flex-direction: column;
+    gap: 3rem;
+  }
+
+  .main-btn{
+    width: 100%;
+    padding: 3rem 1.5rem; 
+    font-size: 4rem;
+    box-sizing: border-box;
+  }
+
+  .details-section{
+    max-width: 90%;
+  }
+
+  .details-text{
+    font-size: 3rem;
+  }
+
+  .details-image img{
+    width: 100%;
+    border-width: 3px;
+  }
+  .info-text{
+    font-size: 2.2rem;
+  }
+}
+
+/* Tablet */
+@media (min-width: 601px) and (max-width: 1024px){
+
+  .overlay-box{
+    top: 8%;
+    padding: 3rem;
+  }
+  .overlay-box h2{
+    font-size: 14rem;
+  }
+
+  .btn-row{
+    top: 65%;
+    left: 50%;
+    gap: 2rem;
+  }
+  .main-btn{
+    font-size: 4rem;
+    padding: 4rem 8rem;
+    white-space: nowrap;
+  }
+
+  .details-section{
+    max-width: 95%;
+  }
+  .details-text{
+    font-size: 4.5rem;
+  }
+  .details-image img{
+    width: 90%;
+    border-width: 5px;
+  }
+  .info-text{
+    font-size: 4rem;
+  }
+}
